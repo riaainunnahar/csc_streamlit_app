@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+mysql-connector-python
+SQLAlchemy
+pymysql
+python-dotenv
+mysqlclient
+cryptography
+tqdm
